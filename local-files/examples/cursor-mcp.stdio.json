@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "local-files": {
+      "command": "node",
+      "args": [
+        "/path/to/REPLACE_ME/konnectors/local-files/server.mjs",
+        "--allowed-directory",
+        "/path/to/REPLACE_ME_allowed_root"
+      ]
+    }
+  }
+}
